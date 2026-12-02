@@ -17,7 +17,7 @@ To reconstruct the dataset from word count distributions, first restore the virt
 Then, run the scripts in `/processing/database_processing` to fetch and process ASJP and Glottolog. After this, run `/processing/structure_and_add_meta_data` to add the country and language data and restructure the CGLU data. This generates `country_language_n_words.csv`, `country_data.csv` and `language_data.csv`, representing the language distributions across countries. These are then processed by the scripts in `/processing/diversity_measures/`. Run `generate_similarities.R` to get a lexical similarity matrix between all languages in the data. Then run `generate_diversity_measures.R` to produce `diversity_measures.csv` which contains all countrywise diversity indices. 
 
 ## Data
-The resulting dataset is found in `data/processed/` and is made available at Zenodo/PLACEHOLDER.
+The resulting dataset is found in `data/processed/` and is made available at [https://doi.org/10.5281/zenodo.24197527](https://doi.org/10.5281/zenodo.24197527).
 
 A data dictionary can be found in `documentation`.
 
@@ -43,7 +43,7 @@ We are not excluding these, because to a certain extent, this is what the landsc
 - .ec = Ecuador (59% of words in Russian)
 
 
-# References
+## References
 - Dunn, J. Mapping languages: the Corpus of Global Language Use. Lang Resources & Evaluation 54, 999–1018 (2020). https://doi.org/10.1007/s10579-020-09489-2
 
 - Jonathan Dunn. 2024. Validating and Exploring Large Geographic Corpora. In Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024), pages 17348–17358, Torino, Italia. ELRA and ICCL. Supplementary data: https://doi.org/10.17605/OSF.IO/A26RH
@@ -55,3 +55,11 @@ We are not excluding these, because to a certain extent, this is what the landsc
 - Leinster, T., & Cobbold, C. A. (2012). Measuring diversity: The importance of species similarity. Ecology, 93(3), 477–489. https://doi.org/10.1890/10-2402.1
 
 - Essfors, H. (2025). Global Linguistic Diversity—Adapting the Leinster-Cobbold Framework from Ecology for Humanities Research. Anthology of Computers and the Humanities, 3, 653–669. https://doi.org/10.63744/srhQaCwGo5mj
+
+## Citation
+If you use the dataset, please cite both WebLingDiv and the underlying CGLU corpus. 
+
+- Essfors, H. (2026). WebLingDiv [Dataset]. Zenodo. [https://doi.org/10.5281/zenodo.24197527](https://doi.org/10.5281/zenodo.24197527)
+- Dunn, J. (2020). Mapping languages: the Corpus of Global Language Use. Language Resources and Evaluation, 54, 999–1018. https://doi.org/10.1007/s10579-020-09489-2
+- Dunn, J. (2024). Validating and Exploring Large Geographic Corpora. In Proceedings of LREC-COLING 2024, pp. 17348–17358.
+
